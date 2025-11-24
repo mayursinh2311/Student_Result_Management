@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Result Management</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #eef2f5;
+            margin: 0;
+            padding: 0;
+        }
+
+        .navbar {
+            background: #1d74b7;
+            color: white;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .navbar a {
+            color: white;
+            margin-left: 20px;
+            text-decoration: none;
+            font-size: 17px;
+        }
+
+        .container {
+            background: white;
+            margin: 40px auto;
+            width: 80%;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin-bottom: 25px;
+        }
+
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+
+        th, td {
+            padding: 12px;
+            font-size: 16px;
+        }
+
+        th {
+            background: #1d74b7;
+            color: white;
+            text-align: left;
+        }
+
+        .btn-back {
+            background: #1d74b7;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            font-size: 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            display: block;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+
+<div class="navbar">
+    STUDENT RESULT MANAGEMENT
+    <div>
+        <a href="#">Home</a>
+        <a href="#">Logout</a>
+    </div>
+</div>
+
+<div class="container">
+    <h2>Student Result</h2>
+
+    <table>
+        <tr>
+            <td><b>Student ID</b></td>
+            <td>S001</td>
+        </tr>
+        <tr>
+            <td><b>Name</b></td>
+            <td>John Doe</td>
+        </tr>
+        <tr>
+            <td><b>Course</b></td>
+            <td>B.Sc. Computer Science</td>
+        </tr>
+        <tr>
+            <td><b>Semester</b></td>
+            <td>1</td>
+        </tr>
+    </table>
+
+    <h3>Subject Marks</h3>
+
+    <table>
+        <tr>
+            <th>Subject</th>
+            <th>Marks Obtained</th>
+            <th>Full Marks</th>
+        </tr>
+        <tr>
+            <td>Mathematics</td>
+            <td>85</td>
+            <td>100</td>
+        </tr>
+        <tr>
+            <td>Physics</td>
+            <td>78</td>
+            <td>100</td>
+        </tr>
+        <tr>
+            <td>Chemistry</td>
+            <td>69</td>
+            <td>100</td>
+        </tr>
+        <tr>
+            <td>English</td>
+            <td>90</td>
+            <td>100</td>
+        </tr>
+    </table>
+
+    <button class="btn-back">Go Back</button>
+</div>
+
+</body>
+</html>
